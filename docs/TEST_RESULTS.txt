@@ -1,0 +1,48 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_llm_connector_and_internal_block (test_integrations.Integrations.test_llm_connector_and_internal_block) ... ok
+test_mcp_stdio_protocol (test_integrations.Integrations.test_mcp_stdio_protocol) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+ok
+test_ocr_image (test_integrations.Integrations.test_ocr_image) ... ok
+test_oidc_signature_issuer_audience_and_role (test_integrations.Integrations.test_oidc_signature_issuer_audience_and_role) ... ok
+test_agent_disable_stops_queued_run (test_workflowiq.SystemTests.test_agent_disable_stops_queued_run) ... ok
+test_audit_chain_detects_edit (test_workflowiq.SystemTests.test_audit_chain_detects_edit) ... ok
+test_auth (test_workflowiq.SystemTests.test_auth) ... ok
+test_body_limit (test_workflowiq.SystemTests.test_body_limit) ... ok
+test_cancel_pending (test_workflowiq.SystemTests.test_cancel_pending) ... ok
+test_crash_recovery (test_workflowiq.SystemTests.test_crash_recovery) ... ok
+test_cross_tenant_run_workflow (test_workflowiq.SystemTests.test_cross_tenant_run_workflow) ... ok
+test_document_cross_tenant_id (test_workflowiq.SystemTests.test_document_cross_tenant_id) ... ok
+test_feedback_and_value_math (test_workflowiq.SystemTests.test_feedback_and_value_math) ... ok
+test_finance_decimal (test_workflowiq.SystemTests.test_finance_decimal) ... ok
+test_health_and_csp (test_workflowiq.SystemTests.test_health_and_csp) ... ok
+test_idempotency (test_workflowiq.SystemTests.test_idempotency) ... ok
+test_independent_approval_and_atomic_record (test_workflowiq.SystemTests.test_independent_approval_and_atomic_record) ... ok
+test_mcp_block_internal (test_workflowiq.SystemTests.test_mcp_block_internal) ... ok
+test_multi_step_rag (test_workflowiq.SystemTests.test_multi_step_rag) ... ok
+test_no_evidence_review (test_workflowiq.SystemTests.test_no_evidence_review) ... ok
+test_observed_roi (test_workflowiq.SystemTests.test_observed_roi) ... ok
+test_pdf_extraction (test_workflowiq.SystemTests.test_pdf_extraction) ... ok
+test_rejection (test_workflowiq.SystemTests.test_rejection) ... ok
+test_restricted_rejected (test_workflowiq.SystemTests.test_restricted_rejected) ... ok
+test_retry_limit (test_workflowiq.SystemTests.test_retry_limit) ... ok
+test_schedule_and_disable (test_workflowiq.SystemTests.test_schedule_and_disable) ... ok
+test_sensitive_data_redaction (test_workflowiq.SystemTests.test_sensitive_data_redaction) ... ok
+test_validation_no_input_echo (test_workflowiq.SystemTests.test_validation_no_input_echo) ... ok
+test_viewer_cannot_mutate (test_workflowiq.SystemTests.test_viewer_cannot_mutate) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.677s
+
+OK
+
+JavaScript syntax validation: PASS (node --check).
+Python compilation: PASS.
+Browser end-to-end test: not executed; Chromium executable unavailable in this environment.
+Container build and cloud deployment: not executed; Docker unavailable.
+OIDC: locally generated RS256 token with mocked JWKS retrieval.
+LLM: mocked HTTP response; no live model endpoint tested.
+MCP: real local stdio protocol test; external HTTPS connector not exercised.
